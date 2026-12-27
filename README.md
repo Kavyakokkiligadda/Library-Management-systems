@@ -1,4 +1,5 @@
 Library Management System
+
 The Library Management System is a menu-driven application developed using the C programming language. It helps manage library information efficiently through various operations such as adding, deleting, modifying, displaying, searching, and sorting book records.
 
 The project uses file handling to store book details permanently, so records can be accessed even after the program is terminated.
